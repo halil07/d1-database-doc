@@ -1,0 +1,112 @@
+---
+title: D1 Dökümantasyonu
+description: Cloudflare Workers ile entegre çalışan, dağıtık SQL veritabanı. Kapsamlı rehber.
+template: splash
+hero:
+  tagline: SQL'in Gücü, Edge'in Hızı
+  image:
+    file: ../../assets/logo.svg
+  actions:
+    - text: Başlarken
+      link: /d1-database/01-mufredat-genel-bakis/
+      icon: <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      variant: primary
+    - text: Temel SQL
+      link: /d1-database/04-temel-sql-komutlari/
+      icon: <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## D1 Nedir?
+
+D1, Cloudflare Workers ile entegre çalışan, SQLite tabanlı dağıtık SQL veritabanıdır. Edge'de çalışan uygulamalarınız için düşük gecikmeli ve yüksek performanslı veri depolama çözümü sunar.
+
+## Neden D1?
+
+<CardGrid stagger>
+	<Card title="⚡ Edge Performansı" icon="<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polygon points='13 2 3 14 12 14 11 22 21 10 12 10 13 2'/></svg>">
+		Kullanıcınıza en yakın konumda veri işleme. Düşük gecikme süresi ve küresel ölçeklenebilirlik. 300+ lokasyonda veritabanı replicasyonu.
+	</Card>
+	<Card title="📘 SQLite Uyumlu" icon="<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z'/></svg>">
+		SQL standardına tam uyumlu. Bildiğiniz SQL sorgularını kullanın. SQLite araç ve kütüphaneleri ile tam entegrasyon.
+	</Card>
+	<Card title="📦 Sunucusuz" icon="<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z'/><polyline points='3.27 6.96 12 12.01 20.73 6.96'/><line x1='12' y1='22.08' x2='12' y2='12'/></svg>">
+		Infrastructure yönetimi gerekmez. Otomatik scaling, backup ve high-availability. Sadece kodunuza odaklanın.
+	</Card>
+	<Card title="🌐 Workers Entegrasyonu" icon="<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><line x1='2' y1='12' x2='22' y2='12'/><path d='M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z'/></svg>">
+		Cloudflare Workers ile sorunsuz entegrasyon. Wrangler CLI ile kolay yönetim. Hono, Prisma gibi frameworklerle uyumlu.
+	</Card>
+</CardGrid>
+
+## Öğrenme Yolculuğu
+
+D1 dökümantasyonu 26 bölümden oluşan kapsamlı bir eğitim programı sunar:
+
+### Başlangıç (1-5)
+- **Bölüm 1:** Müfredat Genel Bakış - D1 öğrenme yolculuğu
+- **Bölüm 2:** D1 Nedir? - Konsept, mimari ve kullanım alanları
+- **Bölüm 3:** İlk Veritabanı - Proje oluşturma ve D1 kurulumu
+- **Bölüm 4:** Temel SQL Komutları - SELECT, INSERT, UPDATE, DELETE
+- **Bölüm 5:** Wrangler ile D1 - CLI komutları ve workflow
+
+### Temel Özellikler (6-11)
+- **Bölüm 6:** D1 Database API - JavaScript/TypeScript API kullanımı
+- **Bölüm 7:** Prepared Statements - Güvenli parametreli sorgular
+- **Bölüm 8:** Return Objects - Sonuç setlerini anlama
+- **Bölüm 9:** SQL Statements - D1'de desteklenen SQL özellikleri
+- **Bölüm 10:** JSON Sorgulama - JSON verilerle çalışma
+- **Bölüm 11:** Foreign Keys - İlişkisel veri yapısı
+
+### İleri Seviye (12-18)
+- **Bölüm 12:** Local Development - Yerel geliştirme ortamı
+- **Bölüm 13:** Remote Development - Prodüksiyon verileriyle çalışma
+- **Bölüm 14:** Index Kullanımı - Performans optimizasyonu
+- **Bölüm 15:** Read Replication - Okuma performansı
+- **Bölüm 16:** Query Optimization - Sorgu performans ipuçları
+- **Bölüm 17:** Time Travel & Backups - Versiyonlama ve geri yükleme
+- **Bölüm 18:** Generated Columns & Import/Export - Gelişmiş özellikler
+
+### Entegrasyon & Uygulama (19-26)
+- **Bölüm 19:** Hono & Prisma ile D1 - ORM entegrasyonu
+- **Bölüm 20:** Diğer Frameworkler - Next.js, Remix, Astro
+- **Bölüm 21:** Debugging & Error Handling - Hata yönetimi
+- **Bölüm 22:** Metrics & Analytics - İzleme ve analiz
+- **Bölüm 23:** Limits, Pricing & Security - Sınırlar ve güvenlik
+- **Bölüm 24-26:** Gerçek Dünya Projeleri - Comments API, Staff Directory, E-Commerce
+
+## Kullanım Alanları
+
+```typescript
+// D1 ile Veri Sorgulama
+export interface Env {
+  DB: D1Database;
+}
+
+export default {
+  async fetch(request: Request, env: Env) {
+    const { results } = await env.DB.prepare(
+      'SELECT * FROM users WHERE id = ?'
+    ).bind(userId).all();
+
+    return Response.json(results);
+  },
+};
+```
+
+## Başlayın
+
+İlk adımı atmak ve geliştirme ortamınızı hazırlamak için başlangıç rehberini inceleyin.
+
+<CardGrid>
+	<Card title="🚀 Hızlı Başlangıç" icon="<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M4.5 16.5c-1.5 1.26-2 5-2 5s3.5-3.5 5-5c.74-.74 2-2 2-2s-1.26-1.26-2-2-5-3.5-5-5 5 3.74 2 5ZM12 15l-3-3M22 2l-10 10M12 8l-3-3M2 22l10-10'/></svg>">
+		5 dakika içinde ilk D1 veritabanınızı oluşturun ve çalıştırın.
+	</Card>
+	<Card title="📖 Temel Kavramlar" icon="<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20'/><path d='M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z'/></svg>">
+		SQL komutları, API kullanımı ve veritabanı tasarımı ile D1 temellerini öğrenin.
+	</Card>
+	<Card title="💻 Örnek Projeler" icon="<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polyline points='16 18 22 12 16 6'/><polyline points='8 6 2 12 8 18'/></svg>">
+		Gerçek dünya örnekleri ile öğrendiklerinizi pekiştirin.
+	</Card>
+</CardGrid>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="d1-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F48120;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E85A1A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="200" cy="200" r="180" fill="url(#d1-gradient)"/>
+
+  <!-- D1 letters -->
+  <text x="200" y="270"
+        font-family="Arial, sans-serif"
+        font-size="160"
+        font-weight="bold"
+        text-anchor="middle"
+        fill="white">D1</text>
+
+  <!-- Database label -->
+  <text x="200" y="320"
+        font-family="Arial, sans-serif"
+        font-size="28"
+        font-weight="bold"
+        text-anchor="middle"
+        fill="white"
+        opacity="0.95">Database</text>
+</svg>
